@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Path to Enlightenment</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700&family=Open+Sans:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header class="main-header">
+        <div class="top-bar">
+            <div class="container">
+                <div class="top-left">
+                    <i class="fas fa-dharmachakra icon"></i>
+                </div>
+                <div class="top-right">
+                    <span><i class="fas fa-envelope"></i> info@pathtoenlightenment.org</span>
+                    <span><i class="fas fa-phone-alt"></i> +1 (123) 456-7890</span>
+                    <a href="#" class="visit-us"><i class="fas fa-map-marker-alt"></i> Visit Us</a>
+                </div>
+            </div>
+        </div>
+
+        <nav class="main-nav">
+            <div class="container">
+                <div class="logo">
+                    <img src="logo.png" alt="Path to Enlightenment Logo">
+                    <span>Path to Enlightenment</span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#">Home</a></li>
+                    <li class="dropdown">
+                        <a href="#">About Us <i class="fas fa-caret-down"></i></a>
+                        <div class="dropdown-content">
+                            <a href="#">Administration Details</a>
+                        </div>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#">Academics <i class="fas fa-caret-down"></i></a>
+                        <div class="dropdown-content">
+                            <a href="#">Academic Activity</a>
+                            <a href="#">Education</a>
+                        </div>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#">Events <i class="fas fa-caret-down"></i></a>
+                        <div class="dropdown-content">
+                            <a href="#">Booking</a>
+                        </div>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#">Resources <i class="fas fa-caret-down"></i></a>
+                        <div class="dropdown-content">
+                            <a href="#">Annual Report</a>
+                            <a href="#">Monthly Booklet</a>
+                            <a href="#">Glimpse to our Book</a>
+                        </div>
+                    </li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <!-- Video background (muted + autoplay for modern browsers) -->
+        <video class="hero-video" autoplay muted loop playsinline>
+            <!-- Use a local video file in the same folder, or an absolute/remote URL. -->
+            <source src="Buddhist_Temple_Video_Generation.mp4" type="video/mp4">
+            <!-- Fallback image for very old browsers -->
+            Your browser does not support the video tag.
+        </video>
+
+        <div class="hero-overlay" aria-hidden="true"></div>
+
+        <div class="hero-content">
+            <h1>Discover Inner Peace. Embrace Ancient Wisdom.</h1>
+            <div class="hero-buttons">
+                <a href="#" class="btn btn-primary">Explore Our Programs</a>
+                <a href="#" class="btn btn-secondary">View Upcoming Events</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Introduction/Welcome Section -->
+    <section class="welcome-section container">
+        <div class="welcome-text">
+            <h2>Welcome to Our Sanctuary</h2>
+            <p>At Path to Enlightenment, we are dedicated to fostering a deeper understanding of Buddhist teachings and
+                practices. Our center serves as a beacon of peace, offering a nurturing environment for spiritual
+                growth, mindful living, and community connection. Join us on a transformative journey towards inner
+                harmony and wisdom.</p>
+            <a href="#" class="btn btn-tertiary">Learn More About Us</a>
+        </div>
+        <div class="welcome-image">
+            <img src='welcome.png'" alt="Welcome Image">
+        </div>
+    </section>
+
+    <!-- Key Offerings/Highlights Section -->
+    <section class="offerings-section">
+        <div class="container">
+            <h2>Our Pillars</h2>
+            <div class="offerings-grid">
+                <div class="offering-card">
+                    <i class="fas fa-book icon"></i>
+                    <h3>Deepen Your Understanding</h3>
+                    <p>Engage in courses, workshops, and lectures on Buddhist philosophy and practice.</p>
+                    <a href="#" class="card-link">View Academic Calendar <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="offering-card">
+                    <i class="fas fa-calendar-alt icon"></i>
+                    <h3>Join Our Community</h3>
+                    <p>Participate in cultural events, meditation retreats, and community gatherings.</p>
+                    <a href="#" class="card-link">Book an Event <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="offering-card">
+                    <i class="fas fa-lightbulb icon"></i>
+                    <h3>Programs for Every Journey</h3>
+                    <p>Discover teachings and practices suitable for all levels, from beginners to advanced.</p>
+                    <a href="#" class="card-link">Explore Courses <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="offering-card">
+                    <i class="fas fa-scroll icon"></i>
+                    <h3>Wisdom at Your Fingertips</h3>
+                    <p>Access our publications, monthly booklets, and annual reports for continuous learning.</p>
+                    <a href="#" class="card-link">Browse Resources <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Upcoming Events Section -->
+    <section class="events-section">
+        <div class="container">
+            <h2>Upcoming Events</h2>
+            <div class="event-cards-wrapper">
+                <div class="event-card">
+                    <img src="Mindfulness-Meditation-Workshop.png"
+                        alt="Meditation Workshop">
+                    <div class="event-info">
+                        <h3>Mindfulness Meditation Workshop</h3>
+                        <p><i class="fas fa-calendar-alt"></i> October 26, 2023</p>
+                        <p><i class="fas fa-clock"></i> 10:00 AM - 1:00 PM</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Main Auditorium</p>
+                        <p>A serene workshop to cultivate presence and inner calm through guided meditation practices.
+                        </p>
+                        <div class="event-actions">
+                            <a href="#" class="btn btn-event-details">Learn More</a>
+                            <a href="#" class="btn btn-event-book">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="event-card">
+                    <img src="Dharma-Talk.png" alt="Dharma Talk">
+                    <div class="event-info">
+                        <h3>Dharma Talk: The Four Noble Truths</h3>
+                        <p><i class="fas fa-calendar-alt"></i> November 10, 2023</p>
+                        <p><i class="fas fa-clock"></i> 6:30 PM - 8:00 PM</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Lecture Hall A</p>
+                        <p>An insightful lecture exploring the fundamental principles of Buddhist philosophy.</p>
+                        <div class="event-actions">
+                            <a href="#" class="btn btn-event-details">Learn More</a>
+                            <a href="#" class="btn btn-event-book">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Glimpse to our Book Section -->
+    <section class="book-glimpse-section">
+        <div class="container">
+            <h2>Insights from Our Publications</h2>
+            <div class="glimpse-grid">
+                <div class="glimpse-card">
+                    <img src="Art-of-Mindful-Living.png" alt="Book Cover 1">
+                    <h3>The Art of Mindful Living</h3>
+                    <p>Discover practical steps to integrate mindfulness into your daily routine...</p>
+                    <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="glimpse-card">
+                    <img src="Buddhist-Wisdom-for-Modern-Challenges.png" alt="Book Cover 2">
+                    <h3>Buddhist Wisdom for Modern Challenges</h3>
+                    <p>Timeless teachings applied to contemporary issues, fostering resilience...</p>
+                    <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="glimpse-card">
+                    <img src="Journey-to-Inner-Peace.png" alt="Book Cover 3">
+                    <h3>Journey to Inner Peace</h3>
+                    <p>A comprehensive guide to meditation, compassion, and self-discovery...</p>
+                    <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action: Support Us -->
+    <section class="support-us-section">
+        <div class="container">
+            <h2>Support Our Mission</h2>
+            <p>Your generosity helps us continue to offer valuable teachings and maintain our sacred space. Join us in
+                spreading peace and wisdom.</p>
+            <a href="#" class="btn btn-primary">Donate Today</a>
+            <a href="#" class="btn btn-secondary">Become a Member</a>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-col">
+                <div class="footer-logo">
+                    <img src="logo.png"
+                        alt="Path to Enlightenment Logo">
+                    <span>Path to Enlightenment</span>
+                </div>
+                <p class="footer-mission">Cultivating Wisdom, Fostering Community, Guiding to Inner Peace.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Academics</a></li>
+                    <li><a href="#">Events</a></li>
+                    <li><a href="#">Booking</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="#">Annual Report</a></li>
+                    <li><a href="#">Monthly Booklet</a></li>
+                    <li><a href="#">Glimpse to our Book</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Us</h4>
+                <p><i class="fas fa-map-marker-alt"></i> 123 Dharma Path, Serenity City, ST 12345</p>
+                <p><i class="fas fa-phone-alt"></i> +1 (123) 456-7890</p>
+                <p><i class="fas fa-envelope"></i> info@pathtoenlightenment.org</p>
+                <!-- Small Google Map Embed placeholder -->
+                <div class="map-embed">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d10000.0!2d-74.0060!3d40.7128!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTPCsDQzJzM0LjkiTiA3NMKwMTUnNDQuOSJF!5e0!3m2!1sen!2sus!4v1678901234567!5m2!1sen!2sus"
+                        width="100%" height="100" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2023 Path to Enlightenment. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript for basic dropdown functionality (optional) -->
+    <script>
+        document.querySelectorAll('.dropdown').forEach(item => {
+            item.addEventListener('click', function (event) {
+                this.querySelector('.dropdown-content').classList.toggle('show');
+            });
+        });
+
+        // Close the dropdown if the user clicks outside of it
+        window.onclick = function (event) {
+            if (!event.target.matches('.dropdown a')) {
+                var dropdowns = document.getElementsByClassName('dropdown-content');
+                for (var i = 0; i < dropdowns.length; i++) {
+                    var openDropdown = dropdowns[i];
+                    if (openDropdown.classList.contains('show')) {
+                        openDropdown.classList.remove('show');
+                    }
+                }
+            }
+        }
+    </script>
+
+</body>
+
+</html>
